@@ -4,7 +4,8 @@
 
 ## dev
 
-https://github.com/kirklin/vite-boot
+- https://github.com/Borodutch/frontend-starter
+- https://github.com/kirklin/vite-boot
 
 - ⚡  [Vue 3](https://github.com/vuejs/vue-next), [Vite 2](https://github.com/vitejs/vite), [pnpm](https://pnpm.js.org/) - born with fastness
 - 💪 [Typescript](https://www.typescriptlang.org/) - of course! necessary
