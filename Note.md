@@ -1,5 +1,9 @@
 - https://github.com/antfu/unplugin-vue-components
 - https://www.redblobgames.com/grids/hexagons/#coordinates-cube
+- https://www.omnicalculator.com/conversion/px-to-em
+- https://www.pixijselementals.com/
+- https://pixijs.io/examples/
+- goodboydigital.com
 
 
 ## dev
